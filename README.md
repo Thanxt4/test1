@@ -60,7 +60,7 @@
   สามารถเพิ่มคำสั่งตัดกระดาษ `GS V` ต่อท้ายใน `EscPosBuilder.kt` ได้เอง
 
 ## โครงสร้างไฟล์หลัก
-
+<!-- pair -->
 ```
 app/src/main/java/com/example/wt80bprinter/
  ├─ MainActivity.kt              UI หลัก + render ข้อความเป็นภาพ
